@@ -1,5 +1,7 @@
 # ConceptEyeTaxonomy2
 
+![pic](pic.png)
+
 What is in the part of a phrase that its words do not explain?
 
 [ConceptEyeTaxonomy](https://github.com/anttiluode/ConceptEyeTaxonomy) found that a real compound's state

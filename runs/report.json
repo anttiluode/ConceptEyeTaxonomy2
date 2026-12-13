@@ -1,0 +1,3595 @@
+{
+ "residue": {
+  "chunk": [
+   {
+    "words": 2,
+    "wordnet_says": "compositional",
+    "n": 8994,
+    "residue_win": 0.8062,
+    "residue_gap": 0.1508,
+    "specific_win": 0.7124,
+    "specific_gap": 0.0876,
+    "chunk_win": 0.9345
+   },
+   {
+    "words": 2,
+    "wordnet_says": "not compositional",
+    "n": 4464,
+    "residue_win": 0.8412,
+    "residue_gap": 0.1861,
+    "specific_win": 0.7834,
+    "specific_gap": 0.1307,
+    "chunk_win": 0.9214
+   },
+   {
+    "words": 3,
+    "wordnet_says": "compositional",
+    "n": 260,
+    "residue_win": 0.8538,
+    "residue_gap": 0.1729,
+    "specific_win": 0.7269,
+    "specific_gap": 0.0841,
+    "chunk_win": 0.9846
+   },
+   {
+    "words": 3,
+    "wordnet_says": "not compositional",
+    "n": 140,
+    "residue_win": 0.8929,
+    "residue_gap": 0.2009,
+    "specific_win": 0.7143,
+    "specific_gap": 0.1133,
+    "chunk_win": 0.9929
+   }
+  ],
+  "detector": [
+   {
+    "words": 2,
+    "auc_chunk": 0.9237,
+    "auc_residue": 0.8166
+   },
+   {
+    "words": 3,
+    "auc_chunk": 0.9763,
+    "auc_residue": 0.8387
+   }
+  ],
+  "chunk_words": [
+   "nightlife",
+   "imperialism",
+   "synagogue",
+   "nationalism",
+   "jihad",
+   "locksmith",
+   "leukemia",
+   "fascism",
+   "firearm",
+   "sitcom",
+   "foreclosure",
+   "adultery",
+   "anesthesia",
+   "acupuncture",
+   "manslaughter"
+  ],
+  "chunk_words_negative": [
+   "biz",
+   "march",
+   "prat",
+   "dak",
+   "mater",
+   "kin",
+   "sect",
+   "gad",
+   "ade",
+   "arb"
+  ],
+  "category": [
+   {
+    "state": "full state",
+    "words": 2,
+    "wordnet_says": "compositional",
+    "n": 8994,
+    "mean": -0.0072,
+    "ci95": [
+     -0.0092,
+     -0.0054
+    ],
+    "share_positive": 0.4424
+   },
+   {
+    "state": "full state",
+    "words": 2,
+    "wordnet_says": "not compositional",
+    "n": 4464,
+    "mean": 0.0223,
+    "ci95": [
+     0.0197,
+     0.0253
+    ],
+    "share_positive": 0.5822
+   },
+   {
+    "state": "full state",
+    "words": 3,
+    "wordnet_says": "compositional",
+    "n": 260,
+    "mean": -0.0127,
+    "ci95": [
+     -0.0237,
+     -0.0012
+    ],
+    "share_positive": 0.3885
+   },
+   {
+    "state": "full state",
+    "words": 3,
+    "wordnet_says": "not compositional",
+    "n": 140,
+    "mean": 0.0304,
+    "ci95": [
+     0.0142,
+     0.047
+    ],
+    "share_positive": 0.6
+   },
+   {
+    "state": "residue",
+    "words": 2,
+    "wordnet_says": "compositional",
+    "n": 8994,
+    "mean": 0.0226,
+    "ci95": [
+     0.0208,
+     0.0244
+    ],
+    "share_positive": 0.5728
+   },
+   {
+    "state": "residue",
+    "words": 2,
+    "wordnet_says": "not compositional",
+    "n": 4464,
+    "mean": 0.0422,
+    "ci95": [
+     0.0397,
+     0.0449
+    ],
+    "share_positive": 0.6747
+   },
+   {
+    "state": "residue",
+    "words": 3,
+    "wordnet_says": "compositional",
+    "n": 260,
+    "mean": 0.0205,
+    "ci95": [
+     0.0101,
+     0.0315
+    ],
+    "share_positive": 0.5538
+   },
+   {
+    "state": "residue",
+    "words": 3,
+    "wordnet_says": "not compositional",
+    "n": 140,
+    "mean": 0.0544,
+    "ci95": [
+     0.0399,
+     0.0707
+    ],
+    "share_positive": 0.75
+   },
+   {
+    "state": "specific residue",
+    "words": 2,
+    "wordnet_says": "compositional",
+    "n": 8994,
+    "mean": 0.0302,
+    "ci95": [
+     0.0285,
+     0.0319
+    ],
+    "share_positive": 0.6298
+   },
+   {
+    "state": "specific residue",
+    "words": 2,
+    "wordnet_says": "not compositional",
+    "n": 4464,
+    "mean": 0.0482,
+    "ci95": [
+     0.0458,
+     0.0507
+    ],
+    "share_positive": 0.7182
+   },
+   {
+    "state": "specific residue",
+    "words": 3,
+    "wordnet_says": "compositional",
+    "n": 260,
+    "mean": 0.0251,
+    "ci95": [
+     0.0152,
+     0.0357
+    ],
+    "share_positive": 0.6077
+   },
+   {
+    "state": "specific residue",
+    "words": 3,
+    "wordnet_says": "not compositional",
+    "n": 140,
+    "mean": 0.0583,
+    "ci95": [
+     0.0453,
+     0.0729
+    ],
+    "share_positive": 0.7786
+   }
+  ],
+  "category_rank": [
+   {
+    "who": "control",
+    "wordnet_says": "not compositional",
+    "n": 4604,
+    "median_rank": 2993.0,
+    "top20": 0.0265
+   },
+   {
+    "who": "control",
+    "wordnet_says": "compositional",
+    "n": 9254,
+    "median_rank": 2775.5,
+    "top20": 0.0421
+   },
+   {
+    "who": "real",
+    "wordnet_says": "not compositional",
+    "n": 4604,
+    "median_rank": 1006.0,
+    "top20": 0.1423
+   },
+   {
+    "who": "real",
+    "wordnet_says": "compositional",
+    "n": 9254,
+    "median_rank": 1361.0,
+    "top20": 0.1094
+   }
+  ],
+  "words": [
+   {
+    "phrase": "lip service",
+    "comp": 0,
+    "specific": 0.892,
+    "state_near": [
+     "homage",
+     "hypocrisy",
+     "mockery",
+     "disdain",
+     "ridicule",
+     "scorn"
+    ],
+    "specific_near": [
+     "homage",
+     "mockery",
+     "hypocrisy",
+     "disdain",
+     "scorn",
+     "ridicule"
+    ],
+    "wordnet": [
+     "deceit"
+    ]
+   },
+   {
+    "phrase": "straw man",
+    "comp": 0,
+    "specific": 0.902,
+    "state_near": [
+     "misinformation",
+     "hoax",
+     "stereotype",
+     "analogy",
+     "parody",
+     "defamation"
+    ],
+    "specific_near": [
+     "misinformation",
+     "hoax",
+     "parody",
+     "stereotype",
+     "analogy",
+     "bluff"
+    ],
+    "wordnet": [
+     "image",
+     "argument",
+     "cheat"
+    ]
+   },
+   {
+    "phrase": "free will",
+    "comp": 0,
+    "specific": 0.829,
+    "state_near": [
+     "democracy",
+     "conscience",
+     "faith",
+     "humility",
+     "autonomy",
+     "morality"
+    ],
+    "specific_near": [
+     "faith",
+     "autonomy",
+     "morality",
+     "karma",
+     "humility",
+     "conscience"
+    ],
+    "wordnet": [
+     "power"
+    ]
+   },
+   {
+    "phrase": "jet lag",
+    "comp": 0,
+    "specific": 0.831,
+    "state_near": [
+     "insomnia",
+     "malaria",
+     "migraine",
+     "nightlife",
+     "nostalgia",
+     "extradition"
+    ],
+    "specific_near": [
+     "insomnia",
+     "exhaustion",
+     "nostalgia",
+     "migraine",
+     "extradition",
+     "malaria"
+    ],
+    "wordnet": [
+     "fatigue"
+    ]
+   },
+   {
+    "phrase": "day care",
+    "comp": 0,
+    "specific": 0.827,
+    "state_near": [
+     "daycare",
+     "kindergarten",
+     "childcare",
+     "preschool",
+     "schooling",
+     "nursery"
+    ],
+    "specific_near": [
+     "daycare",
+     "kindergarten",
+     "preschool",
+     "childcare",
+     "nursery",
+     "schooling"
+    ],
+    "wordnet": [
+     "childcare"
+    ]
+   },
+   {
+    "phrase": "dark horse",
+    "comp": 0,
+    "specific": 0.844,
+    "state_near": [
+     "cavalry",
+     "phantom",
+     "hero",
+     "powerhouse",
+     "pony",
+     "warrior"
+    ],
+    "specific_near": [
+     "insider",
+     "contender",
+     "savvy",
+     "blockbuster",
+     "powerhouse",
+     "jackpot"
+    ],
+    "wordnet": [
+     "candidate"
+    ]
+   },
+   {
+    "phrase": "fair use",
+    "comp": 1,
+    "specific": 0.868,
+    "state_near": [
+     "defamation",
+     "plagiarism",
+     "copyright",
+     "slander",
+     "piracy",
+     "censorship"
+    ],
+    "specific_near": [
+     "defamation",
+     "plagiarism",
+     "copyright",
+     "infringement",
+     "slander",
+     "piracy"
+    ],
+    "wordnet": [
+     "enjoyment"
+    ]
+   },
+   {
+    "phrase": "credit crunch",
+    "comp": 0,
+    "specific": 0.843,
+    "state_near": [
+     "recession",
+     "austerity",
+     "bankruptcy",
+     "foreclosure",
+     "globalization",
+     "inflation"
+    ],
+    "specific_near": [
+     "recession",
+     "austerity",
+     "crisis",
+     "bankruptcy",
+     "inflation",
+     "shortage"
+    ],
+    "wordnet": [
+     "condition"
+    ]
+   },
+   {
+    "phrase": "motor home",
+    "comp": 0,
+    "specific": 0.887,
+    "state_near": [
+     "camper",
+     "caravan",
+     "camping",
+     "tent",
+     "hostel",
+     "yacht"
+    ],
+    "specific_near": [
+     "camper",
+     "caravan",
+     "camping",
+     "tent",
+     "yacht",
+     "trailer"
+    ],
+    "wordnet": []
+   },
+   {
+    "phrase": "power point",
+    "comp": 1,
+    "specific": 0.916,
+    "state_near": [
+     "projector",
+     "keynote",
+     "presentation",
+     "presenter",
+     "poster",
+     "highlight"
+    ],
+    "specific_near": [
+     "keynote",
+     "projector",
+     "presentation",
+     "presenter",
+     "video",
+     "poster"
+    ],
+    "wordnet": [
+     "outlet"
+    ]
+   },
+   {
+    "phrase": "least common multiple",
+    "comp": 1,
+    "specific": 0.856,
+    "state_near": [
+     "lcm",
+     "multiplication",
+     "factorial",
+     "quotient",
+     "divisor",
+     "wavelength"
+    ],
+    "specific_near": [
+     "lcm",
+     "multiplication",
+     "divisor",
+     "quotient",
+     "factorial",
+     "permutation"
+    ],
+    "wordnet": [
+     "product"
+    ]
+   },
+   {
+    "phrase": "goal line",
+    "comp": 1,
+    "specific": 0.889,
+    "state_near": [
+     "referee",
+     "goalie",
+     "touchdown",
+     "goalkeeper",
+     "halftime",
+     "inning"
+    ],
+    "specific_near": [
+     "referee",
+     "kickoff",
+     "touchdown",
+     "halftime",
+     "goalie",
+     "outfield"
+    ],
+    "wordnet": [
+     "mark"
+    ]
+   },
+   {
+    "phrase": "fire truck",
+    "comp": 1,
+    "specific": 0.661,
+    "state_near": [
+     "ambulance",
+     "firefighter",
+     "helicopter",
+     "tram",
+     "submarine",
+     "courthouse"
+    ],
+    "specific_near": [
+     "firefighter",
+     "ambulance",
+     "dispatcher",
+     "police",
+     "policeman",
+     "hospital"
+    ],
+    "wordnet": []
+   },
+   {
+    "phrase": "white lie",
+    "comp": 1,
+    "specific": 0.792,
+    "state_near": [
+     "placebo",
+     "lying",
+     "joke",
+     "falsehood",
+     "mischief",
+     "hoax"
+    ],
+    "specific_near": [
+     "placebo",
+     "prank",
+     "joke",
+     "mischief",
+     "hoax",
+     "falsehood"
+    ],
+    "wordnet": [
+     "falsehood"
+    ]
+   },
+   {
+    "phrase": "cold war",
+    "comp": 0,
+    "specific": 0.738,
+    "state_near": [
+     "communist",
+     "apartheid",
+     "communism",
+     "imperialism",
+     "socialist",
+     "fascism"
+    ],
+    "specific_near": [
+     "communist",
+     "apartheid",
+     "socialist",
+     "communism",
+     "imperialism",
+     "neoliberal"
+    ],
+    "wordnet": [
+     "hostility"
+    ]
+   },
+   {
+    "phrase": "black market",
+    "comp": 1,
+    "specific": 0.743,
+    "state_near": [
+     "counterfeit",
+     "marketplace",
+     "merchant",
+     "blacklist",
+     "underworld",
+     "prostitute"
+    ],
+    "specific_near": [
+     "counterfeit",
+     "underworld",
+     "covert",
+     "mafia",
+     "piracy",
+     "blacklist"
+    ],
+    "wordnet": [
+     "class",
+     "marketplace"
+    ]
+   },
+   {
+    "phrase": "small talk",
+    "comp": 0,
+    "specific": 0.663,
+    "state_near": [
+     "flirting",
+     "slang",
+     "talking",
+     "nightlife",
+     "flirt",
+     "speaking"
+    ],
+    "specific_near": [
+     "flirting",
+     "slang",
+     "flirt",
+     "etiquette",
+     "nightlife",
+     "incest"
+    ],
+    "wordnet": [
+     "chat"
+    ]
+   },
+   {
+    "phrase": "dead end",
+    "comp": 0,
+    "specific": 0.839,
+    "state_near": [
+     "deadlock",
+     "alley",
+     "boring",
+     "sideline",
+     "inevitable",
+     "barren"
+    ],
+    "specific_near": [
+     "alley",
+     "niche",
+     "boring",
+     "deadlock",
+     "sideline",
+     "loophole"
+    ],
+    "wordnet": [
+     "situation",
+     "passage"
+    ]
+   },
+   {
+    "phrase": "blind spot",
+    "comp": 0,
+    "specific": 0.839,
+    "state_near": [
+     "spotting",
+     "blindness",
+     "loophole",
+     "slit",
+     "spoiler",
+     "flaw"
+    ],
+    "specific_near": [
+     "loophole",
+     "weakness",
+     "limitation",
+     "downtime",
+     "inability",
+     "flaw"
+    ],
+    "wordnet": [
+     "point",
+     "topic"
+    ]
+   },
+   {
+    "phrase": "glass ceiling",
+    "comp": 1,
+    "specific": 0.81,
+    "state_near": [
+     "loophole",
+     "centerpiece",
+     "bottleneck",
+     "censorship",
+     "cupboard",
+     "lockdown"
+    ],
+    "specific_near": [
+     "loophole",
+     "lockdown",
+     "empowerment",
+     "privilege",
+     "battleground",
+     "confinement"
+    ],
+    "wordnet": [
+     "roof"
+    ]
+   },
+   {
+    "phrase": "brain drain",
+    "comp": 1,
+    "specific": 0.861,
+    "state_near": [
+     "manpower",
+     "immigrant",
+     "genocide",
+     "migration",
+     "immigration",
+     "racism"
+    ],
+    "specific_near": [
+     "manpower",
+     "migration",
+     "immigrant",
+     "recruitment",
+     "immigration",
+     "genocide"
+    ],
+    "wordnet": [
+     "depletion"
+    ]
+   },
+   {
+    "phrase": "elbow grease",
+    "comp": 0,
+    "specific": 0.757,
+    "state_near": [
+     "goggles",
+     "wrench",
+     "forearm",
+     "vinegar",
+     "shovel",
+     "lipstick"
+    ],
+    "specific_near": [
+     "geek",
+     "gee",
+     "nerd",
+     "grunt",
+     "earnest",
+     "brute"
+    ],
+    "wordnet": [
+     "labor"
+    ]
+   },
+   {
+    "phrase": "salad days",
+    "comp": 0,
+    "specific": 0.87,
+    "state_near": [
+     "day",
+     "colors",
+     "payday",
+     "years",
+     "colours",
+     "weekday"
+    ],
+    "specific_near": [
+     "majors",
+     "agora",
+     "youngster",
+     "payday",
+     "battleground",
+     "beau"
+    ],
+    "wordnet": [
+     "period"
+    ]
+   },
+   {
+    "phrase": "sweet tooth",
+    "comp": 0,
+    "specific": 0.784,
+    "state_near": [
+     "craving",
+     "thirst",
+     "appetite",
+     "snack",
+     "candy",
+     "dessert"
+    ],
+    "specific_near": [
+     "craving",
+     "appetite",
+     "penchant",
+     "thirst",
+     "greed",
+     "munch"
+    ],
+    "wordnet": [
+     "appetite"
+    ]
+   },
+   {
+    "phrase": "flea market",
+    "comp": 1,
+    "specific": 0.609,
+    "state_near": [
+     "marketplace",
+     "festival",
+     "concert",
+     "boutique",
+     "supermarket",
+     "nightlife"
+    ],
+    "specific_near": [
+     "festival",
+     "concert",
+     "boutique",
+     "auction",
+     "nightlife",
+     "exhibition"
+    ],
+    "wordnet": [
+     "marketplace"
+    ]
+   },
+   {
+    "phrase": "iron curtain",
+    "comp": 0,
+    "specific": 0.773,
+    "state_near": [
+     "fence",
+     "veil",
+     "twilight",
+     "apartheid",
+     "blackout",
+     "hysteria"
+    ],
+    "specific_near": [
+     "berlin",
+     "brink",
+     "apartheid",
+     "twilight",
+     "intrigue",
+     "enlightenment"
+    ],
+    "wordnet": [
+     "barrier"
+    ]
+   },
+   {
+    "phrase": "community chest",
+    "comp": 0,
+    "specific": 0.935,
+    "state_near": [
+     "monopoly",
+     "jeopardy",
+     "checker",
+     "roulette",
+     "gum",
+     "allowance"
+    ],
+    "specific_near": [
+     "monopoly",
+     "jeopardy",
+     "contestant",
+     "allowance",
+     "roulette",
+     "gum"
+    ],
+    "wordnet": [
+     "charity"
+    ]
+   },
+   {
+    "phrase": "drug bust",
+    "comp": 0,
+    "specific": 0.931,
+    "state_near": [
+     "arrest",
+     "crackdown",
+     "forfeiture",
+     "indictment",
+     "customs",
+     "prosecutor"
+    ],
+    "specific_near": [
+     "arrest",
+     "crackdown",
+     "forfeiture",
+     "indictment",
+     "enforcement",
+     "authorities"
+    ],
+    "wordnet": [
+     "seizure"
+    ]
+   },
+   {
+    "phrase": "high horse",
+    "comp": 0,
+    "specific": 0.929,
+    "state_near": [
+     "arrogance",
+     "boast",
+     "loser",
+     "asshole",
+     "coward",
+     "brag"
+    ],
+    "specific_near": [
+     "boast",
+     "arrogance",
+     "brag",
+     "asshole",
+     "standpoint",
+     "loser"
+    ],
+    "wordnet": [
+     "attitude"
+    ]
+   },
+   {
+    "phrase": "square one",
+    "comp": 0,
+    "specific": 0.92,
+    "state_near": [
+     "homer",
+     "jeopardy",
+     "chooser",
+     "nova",
+     "infinity",
+     "halo"
+    ],
+    "specific_near": [
+     "homer",
+     "jeopardy",
+     "halo",
+     "genesis",
+     "chooser",
+     "nova"
+    ],
+    "wordnet": [
+     "situation"
+    ]
+   },
+   {
+    "phrase": "shoe string",
+    "comp": 0,
+    "specific": 0.919,
+    "state_near": [
+     "rope",
+     "cords",
+     "thread",
+     "strap",
+     "chain",
+     "wire"
+    ],
+    "specific_near": [
+     "rope",
+     "cords",
+     "thread",
+     "strand",
+     "chain",
+     "cord"
+    ],
+    "wordnet": [
+     "measure",
+     "lace"
+    ]
+   },
+   {
+    "phrase": "close call",
+    "comp": 0,
+    "specific": 0.915,
+    "state_near": [
+     "brink",
+     "coincidence",
+     "dilemma",
+     "debacle",
+     "thriller",
+     "standoff"
+    ],
+    "specific_near": [
+     "brink",
+     "debacle",
+     "dilemma",
+     "coincidence",
+     "showdown",
+     "thriller"
+    ],
+    "wordnet": [
+     "accomplishment"
+    ]
+   },
+   {
+    "phrase": "daylight saving",
+    "comp": 0,
+    "specific": 0.914,
+    "state_near": [
+     "overtime",
+     "vending",
+     "recycling",
+     "savings",
+     "prohibition",
+     "segregation"
+    ],
+    "specific_near": [
+     "vending",
+     "overtime",
+     "prohibition",
+     "jerk",
+     "amnesty",
+     "diesel"
+    ],
+    "wordnet": [
+     "time"
+    ]
+   },
+   {
+    "phrase": "elder hand",
+    "comp": 0,
+    "specific": 0.913,
+    "state_near": [
+     "hands",
+     "homer",
+     "granny",
+     "putt",
+     "smith",
+     "links"
+    ],
+    "specific_near": [
+     "homer",
+     "putt",
+     "bye",
+     "links",
+     "buzz",
+     "granny"
+    ],
+    "wordnet": [
+     "player"
+    ]
+   },
+   {
+    "phrase": "quarter tone",
+    "comp": 0,
+    "specific": 0.912,
+    "state_near": [
+     "forte",
+     "octave",
+     "teaspoon",
+     "tuner",
+     "notation",
+     "tempo"
+    ],
+    "specific_near": [
+     "forte",
+     "indie",
+     "octave",
+     "notation",
+     "funk",
+     "chooser"
+    ],
+    "wordnet": [
+     "interval"
+    ]
+   },
+   {
+    "phrase": "window dresser",
+    "comp": 0,
+    "specific": 0.909,
+    "state_near": [
+     "cleaners",
+     "logger",
+     "dressing",
+     "eater",
+     "builder",
+     "stripper"
+    ],
+    "specific_near": [
+     "logger",
+     "responder",
+     "eater",
+     "decorator",
+     "cleaners",
+     "builder"
+    ],
+    "wordnet": [
+     "artisan"
+    ]
+   },
+   {
+    "phrase": "whip hand",
+    "comp": 0,
+    "specific": 0.909,
+    "state_near": [
+     "hands",
+     "handler",
+     "haste",
+     "handicap",
+     "standpoint",
+     "turnaround"
+    ],
+    "specific_near": [
+     "standpoint",
+     "consideration",
+     "turnaround",
+     "meantime",
+     "then",
+     "behalf"
+    ],
+    "wordnet": [
+     "superiority"
+    ]
+   },
+   {
+    "phrase": "sky wave",
+    "comp": 0,
+    "specific": 0.908,
+    "state_near": [
+     "satellite",
+     "radar",
+     "wavelength",
+     "antenna",
+     "haze",
+     "transmitter"
+    ],
+    "specific_near": [
+     "transmitter",
+     "radar",
+     "satellite",
+     "tuner",
+     "antenna",
+     "thrust"
+    ],
+    "wordnet": [
+     "radiation"
+    ]
+   },
+   {
+    "phrase": "daylight savings",
+    "comp": 0,
+    "specific": 0.906,
+    "state_near": [
+     "vending",
+     "recycling",
+     "overtime",
+     "seasonal",
+     "amnesty",
+     "clocks"
+    ],
+    "specific_near": [
+     "vending",
+     "overtime",
+     "amnesty",
+     "clocks",
+     "curry",
+     "seasonal"
+    ],
+    "wordnet": [
+     "time"
+    ]
+   },
+   {
+    "phrase": "slip ring",
+    "comp": 0,
+    "specific": 0.906,
+    "state_near": [
+     "coupling",
+     "indexer",
+     "hinge",
+     "joystick",
+     "gearbox",
+     "rotary"
+    ],
+    "specific_near": [
+     "coupling",
+     "rotary",
+     "indexer",
+     "spline",
+     "pivot",
+     "crank"
+    ],
+    "wordnet": [
+     "connection"
+    ]
+   },
+   {
+    "phrase": "type family",
+    "comp": 0,
+    "specific": 0.905,
+    "state_near": [
+     "trait",
+     "interface",
+     "allocator",
+     "class",
+     "delegate",
+     "mutation"
+    ],
+    "specific_near": [
+     "trait",
+     "allocator",
+     "mutation",
+     "lambda",
+     "delegate",
+     "interface"
+    ],
+    "wordnet": [
+     "character"
+    ]
+   },
+   {
+    "phrase": "head restraint",
+    "comp": 0,
+    "specific": 0.904,
+    "state_near": [
+     "upholstery",
+     "headset",
+     "buckle",
+     "bedding",
+     "cushion",
+     "windshield"
+    ],
+    "specific_near": [
+     "upholstery",
+     "buckle",
+     "cushion",
+     "bedding",
+     "tuner",
+     "douche"
+    ],
+    "wordnet": [
+     "cushion"
+    ]
+   },
+   {
+    "phrase": "board foot",
+    "comp": 0,
+    "specific": 0.904,
+    "state_near": [
+     "ounce",
+     "inch",
+     "pound",
+     "acre",
+     "tablespoon",
+     "gallon"
+    ],
+    "specific_near": [
+     "fray",
+     "logger",
+     "ounce",
+     "pound",
+     "fuss",
+     "figuring"
+    ],
+    "wordnet": [
+     "unit"
+    ]
+   },
+   {
+    "phrase": "upper hand",
+    "comp": 0,
+    "specific": 0.903,
+    "state_near": [
+     "disadvantage",
+     "advantage",
+     "downside",
+     "drawback",
+     "standpoint",
+     "forefront"
+    ],
+    "specific_near": [
+     "disadvantage",
+     "advantage",
+     "downside",
+     "drawback",
+     "standpoint",
+     "superiority"
+    ],
+    "wordnet": [
+     "superiority"
+    ]
+   },
+   {
+    "phrase": "battle royal",
+    "comp": 0,
+    "specific": 0.903,
+    "state_near": [
+     "wrestling",
+     "wrestler",
+     "rally",
+     "rematch",
+     "duel",
+     "brawl"
+    ],
+    "specific_near": [
+     "wrestling",
+     "rematch",
+     "wrestler",
+     "rally",
+     "matchmaking",
+     "contender"
+    ],
+    "wordnet": [
+     "disturbance"
+    ]
+   },
+   {
+    "phrase": "coffee ring",
+    "comp": 0,
+    "specific": 0.901,
+    "state_near": [
+     "burner",
+     "rings",
+     "grill",
+     "sieve",
+     "rim",
+     "grille"
+    ],
+    "specific_near": [
+     "burner",
+     "squirt",
+     "frying",
+     "smear",
+     "streak",
+     "spraying"
+    ],
+    "wordnet": [
+     "cake"
+    ]
+   },
+   {
+    "phrase": "brittle star",
+    "comp": 0,
+    "specific": 0.899,
+    "state_near": [
+     "squid",
+     "crab",
+     "lobster",
+     "clam",
+     "shrimp",
+     "insect"
+    ],
+    "specific_near": [
+     "squid",
+     "lobster",
+     "crab",
+     "clam",
+     "shrimp",
+     "insect"
+    ],
+    "wordnet": [
+     "animal"
+    ]
+   },
+   {
+    "phrase": "jail bird",
+    "comp": 0,
+    "specific": 0.896,
+    "state_near": [
+     "bastard",
+     "bitch",
+     "killer",
+     "jerk",
+     "asshole",
+     "loser"
+    ],
+    "specific_near": [
+     "loser",
+     "killer",
+     "bastard",
+     "asshole",
+     "jerk",
+     "outlaw"
+    ],
+    "wordnet": [
+     "criminal"
+    ]
+   },
+   {
+    "phrase": "car pool",
+    "comp": 0,
+    "specific": 0.896,
+    "state_near": [
+     "taxi",
+     "taxis",
+     "haul",
+     "commute",
+     "park",
+     "allowance"
+    ],
+    "specific_near": [
+     "haul",
+     "browse",
+     "commute",
+     "taxi",
+     "allowance",
+     "taxis"
+    ],
+    "wordnet": [
+     "set"
+    ]
+   },
+   {
+    "phrase": "carriage return",
+    "comp": 0,
+    "specific": 0.895,
+    "state_near": [
+     "hyperlink",
+     "reset",
+     "bold",
+     "punctuation",
+     "null",
+     "serif"
+    ],
+    "specific_near": [
+     "bold",
+     "reset",
+     "punctuation",
+     "comma",
+     "hyperlink",
+     "formatting"
+    ],
+    "wordnet": [
+     "operation"
+    ]
+   }
+  ],
+  "kinship": [
+   {
+    "state": "full state",
+    "pairs": 30000,
+    "rho": 0.2244
+   },
+   {
+    "state": "residue",
+    "pairs": 30000,
+    "rho": 0.0971
+   },
+   {
+    "state": "specific residue",
+    "pairs": 30000,
+    "rho": 0.1285
+   },
+   {
+    "state": "specific residue (same pairs)",
+    "pairs": 24449,
+    "rho": 0.1113
+   },
+   {
+    "state": "controls' specific residue (same pairs)",
+    "pairs": 24449,
+    "rho": 0.0727
+   }
+  ],
+  "nearest": [
+   {
+    "state": "full state",
+    "queries": 2929,
+    "mean_wordnet": 0.5428
+   },
+   {
+    "state": "specific residue",
+    "queries": 2981,
+    "mean_wordnet": 0.4966
+   },
+   {
+    "state": "random partner",
+    "queries": 30000,
+    "mean_wordnet": 0.2515
+   }
+  ]
+ },
+ "rename": {
+  "raw": {
+   "on": 0.1768,
+   "null": 0.0587,
+   "by_size": [
+    {
+     "sizes": "2-2",
+     "nodes": 3370,
+     "on": 0.2448
+    },
+    {
+     "sizes": "3-5",
+     "nodes": 2424,
+     "on": 0.1832
+    },
+    {
+     "sizes": "6-20",
+     "nodes": 1604,
+     "on": 0.0867
+    },
+    {
+     "sizes": "21-100",
+     "nodes": 479,
+     "on": 0.0125
+    },
+    {
+     "sizes": "101+",
+     "nodes": 122,
+     "on": 0.0
+    }
+   ],
+   "distinct": 0.048,
+   "top_words": [
+    "noun",
+    "concept",
+    "object",
+    "substance",
+    "person",
+    "entity",
+    "material",
+    "animal",
+    "event",
+    "tool",
+    "plant",
+    "container"
+   ]
+  },
+  "cal": {
+   "on": 0.1479,
+   "null": 0.0136,
+   "by_size": [
+    {
+     "sizes": "2-2",
+     "nodes": 3370,
+     "on": 0.2273
+    },
+    {
+     "sizes": "3-5",
+     "nodes": 2424,
+     "on": 0.1386
+    },
+    {
+     "sizes": "6-20",
+     "nodes": 1604,
+     "on": 0.0486
+    },
+    {
+     "sizes": "21-100",
+     "nodes": 479,
+     "on": 0.0063
+    },
+    {
+     "sizes": "101+",
+     "nodes": 122,
+     "on": 0.0
+    }
+   ],
+   "distinct": 0.1151,
+   "top_words": [
+    "concept",
+    "noun",
+    "person",
+    "tool",
+    "object",
+    "measure",
+    "quality",
+    "feeling",
+    "material",
+    "process",
+    "animal",
+    "substance"
+   ]
+  },
+  "con": {
+   "on": 0.1465,
+   "null": 0.0559,
+   "by_size": [
+    {
+     "sizes": "2-2",
+     "nodes": 3370,
+     "on": 0.2074
+    },
+    {
+     "sizes": "3-5",
+     "nodes": 2424,
+     "on": 0.1436
+    },
+    {
+     "sizes": "6-20",
+     "nodes": 1604,
+     "on": 0.0686
+    },
+    {
+     "sizes": "21-100",
+     "nodes": 479,
+     "on": 0.0271
+    },
+    {
+     "sizes": "101+",
+     "nodes": 122,
+     "on": 0.0164
+    }
+   ],
+   "distinct": 0.1275,
+   "top_words": [
+    "concept",
+    "noun",
+    "object",
+    "entity",
+    "substance",
+    "material",
+    "person",
+    "tool",
+    "event",
+    "animal",
+    "container",
+    "phenomenon"
+   ]
+  }
+ },
+ "readouts": {
+  "gain": [
+   {
+    "readout": "band:kind",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 0.8062,
+    "ci95": [
+     0.5056,
+     1.0883
+    ],
+    "share_positive": 0.5273
+   },
+   {
+    "readout": "band:kind",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 2.7528,
+    "ci95": [
+     2.4678,
+     3.0443
+    ],
+    "share_positive": 0.6713
+   },
+   {
+    "readout": "band:mean",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 2.5477,
+    "ci95": [
+     2.2417,
+     2.851
+    ],
+    "share_positive": 0.636
+   },
+   {
+    "readout": "band:mean",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 5.3473,
+    "ci95": [
+     4.9999,
+     5.7056
+    ],
+    "share_positive": 0.7807
+   },
+   {
+    "readout": "band:name",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 1.9408,
+    "ci95": [
+     1.6208,
+     2.2668
+    ],
+    "share_positive": 0.596
+   },
+   {
+    "readout": "band:name",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 5.047,
+    "ci95": [
+     4.6975,
+     5.4038
+    ],
+    "share_positive": 0.7727
+   },
+   {
+    "readout": "random:kind",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": -0.405,
+    "ci95": [
+     -0.5731,
+     -0.2422
+    ],
+    "share_positive": 0.4487
+   },
+   {
+    "readout": "random:kind",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": -0.3744,
+    "ci95": [
+     -0.5429,
+     -0.1968
+    ],
+    "share_positive": 0.4567
+   },
+   {
+    "readout": "random:mean",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": -0.5721,
+    "ci95": [
+     -0.8188,
+     -0.3241
+    ],
+    "share_positive": 0.448
+   },
+   {
+    "readout": "random:mean",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": -0.6714,
+    "ci95": [
+     -0.9182,
+     -0.4168
+    ],
+    "share_positive": 0.45
+   },
+   {
+    "readout": "random:name",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": -0.4177,
+    "ci95": [
+     -0.6779,
+     -0.1802
+    ],
+    "share_positive": 0.4773
+   },
+   {
+    "readout": "random:name",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": -0.3636,
+    "ci95": [
+     -0.619,
+     -0.1181
+    ],
+    "share_positive": 0.4787
+   },
+   {
+    "readout": "residue:kind",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 1.8131,
+    "ci95": [
+     1.4688,
+     2.1564
+    ],
+    "share_positive": 0.592
+   },
+   {
+    "readout": "residue:kind",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 3.7042,
+    "ci95": [
+     3.3751,
+     4.0224
+    ],
+    "share_positive": 0.71
+   },
+   {
+    "readout": "residue:mean",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 2.6583,
+    "ci95": [
+     2.2928,
+     3.0366
+    ],
+    "share_positive": 0.644
+   },
+   {
+    "readout": "residue:mean",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 4.6537,
+    "ci95": [
+     4.2786,
+     5.0097
+    ],
+    "share_positive": 0.7293
+   },
+   {
+    "readout": "residue:name",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 2.5862,
+    "ci95": [
+     2.2472,
+     2.9437
+    ],
+    "share_positive": 0.6367
+   },
+   {
+    "readout": "residue:name",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 4.8247,
+    "ci95": [
+     4.4567,
+     5.1872
+    ],
+    "share_positive": 0.752
+   },
+   {
+    "readout": "specific:kind",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 1.8922,
+    "ci95": [
+     1.5914,
+     2.2097
+    ],
+    "share_positive": 0.5993
+   },
+   {
+    "readout": "specific:kind",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 3.631,
+    "ci95": [
+     3.3175,
+     3.9438
+    ],
+    "share_positive": 0.706
+   },
+   {
+    "readout": "specific:mean",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 2.6438,
+    "ci95": [
+     2.2865,
+     3.0013
+    ],
+    "share_positive": 0.632
+   },
+   {
+    "readout": "specific:mean",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 4.643,
+    "ci95": [
+     4.2862,
+     5.0205
+    ],
+    "share_positive": 0.7367
+   },
+   {
+    "readout": "specific:name",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 2.34,
+    "ci95": [
+     1.9965,
+     2.6719
+    ],
+    "share_positive": 0.6207
+   },
+   {
+    "readout": "specific:name",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 4.5936,
+    "ci95": [
+     4.2321,
+     4.9319
+    ],
+    "share_positive": 0.734
+   },
+   {
+    "readout": "state:kind",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 1.3158,
+    "ci95": [
+     1.0746,
+     1.5637
+    ],
+    "share_positive": 0.578
+   },
+   {
+    "readout": "state:kind",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 3.3548,
+    "ci95": [
+     3.098,
+     3.6288
+    ],
+    "share_positive": 0.7407
+   },
+   {
+    "readout": "state:mean",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 2.7859,
+    "ci95": [
+     2.4873,
+     3.0972
+    ],
+    "share_positive": 0.6633
+   },
+   {
+    "readout": "state:mean",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 5.6119,
+    "ci95": [
+     5.2646,
+     5.9553
+    ],
+    "share_positive": 0.8047
+   },
+   {
+    "readout": "state:name",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 2.8879,
+    "ci95": [
+     2.5992,
+     3.1759
+    ],
+    "share_positive": 0.6673
+   },
+   {
+    "readout": "state:name",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 5.8587,
+    "ci95": [
+     5.5095,
+     6.223
+    ],
+    "share_positive": 0.81
+   },
+   {
+    "readout": "text:kind",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 2.4779,
+    "ci95": [
+     2.1261,
+     2.8151
+    ],
+    "share_positive": 0.6313
+   },
+   {
+    "readout": "text:kind",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 4.3334,
+    "ci95": [
+     3.9867,
+     4.6796
+    ],
+    "share_positive": 0.736
+   },
+   {
+    "readout": "text:mean",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 5.0595,
+    "ci95": [
+     4.7096,
+     5.4659
+    ],
+    "share_positive": 0.7407
+   },
+   {
+    "readout": "text:mean",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 8.1077,
+    "ci95": [
+     7.6885,
+     8.5155
+    ],
+    "share_positive": 0.842
+   },
+   {
+    "readout": "text:name",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "mean": 3.7426,
+    "ci95": [
+     3.355,
+     4.1402
+    ],
+    "share_positive": 0.6867
+   },
+   {
+    "readout": "text:name",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "mean": 7.0057,
+    "ci95": [
+     6.5848,
+     7.4052
+    ],
+    "share_positive": 0.8033
+   }
+  ],
+  "kinds": [
+   {
+    "readout": "band:kind",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.1247,
+    "modifier": 0.002,
+    "wordnet_ancestor": 0.3427,
+    "same_as_text": 0.3407,
+    "other": 0.19
+   },
+   {
+    "readout": "band:kind",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.0613,
+    "modifier": 0.0067,
+    "wordnet_ancestor": 0.3727,
+    "same_as_text": 0.3633,
+    "other": 0.196
+   },
+   {
+    "readout": "band:kind",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1494,
+    "last_word": 0.2229,
+    "modifier": 0.0007,
+    "wordnet_ancestor": 0.2758,
+    "same_as_text": 0.2724,
+    "other": 0.2282
+   },
+   {
+    "readout": "band:kind",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1491,
+    "last_word": 0.1482,
+    "modifier": 0.0127,
+    "wordnet_ancestor": 0.2636,
+    "same_as_text": 0.3011,
+    "other": 0.2743
+   },
+   {
+    "readout": "band:mean",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.588,
+    "modifier": 0.0133,
+    "wordnet_ancestor": 0.1073,
+    "same_as_text": 0.1327,
+    "other": 0.1587
+   },
+   {
+    "readout": "band:mean",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.5007,
+    "modifier": 0.0367,
+    "wordnet_ancestor": 0.12,
+    "same_as_text": 0.1707,
+    "other": 0.172
+   },
+   {
+    "readout": "band:mean",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1488,
+    "last_word": 0.5974,
+    "modifier": 0.0195,
+    "wordnet_ancestor": 0.0867,
+    "same_as_text": 0.1196,
+    "other": 0.1767
+   },
+   {
+    "readout": "band:mean",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1486,
+    "last_word": 0.5296,
+    "modifier": 0.031,
+    "wordnet_ancestor": 0.0875,
+    "same_as_text": 0.148,
+    "other": 0.2039
+   },
+   {
+    "readout": "band:name",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.7333,
+    "modifier": 0.0147,
+    "wordnet_ancestor": 0.06,
+    "same_as_text": 0.0727,
+    "other": 0.1193
+   },
+   {
+    "readout": "band:name",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.6367,
+    "modifier": 0.0333,
+    "wordnet_ancestor": 0.0753,
+    "same_as_text": 0.1027,
+    "other": 0.152
+   },
+   {
+    "readout": "band:name",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.7167,
+    "modifier": 0.0213,
+    "wordnet_ancestor": 0.0447,
+    "same_as_text": 0.0793,
+    "other": 0.138
+   },
+   {
+    "readout": "band:name",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1499,
+    "last_word": 0.5977,
+    "modifier": 0.042,
+    "wordnet_ancestor": 0.0487,
+    "same_as_text": 0.1254,
+    "other": 0.1861
+   },
+   {
+    "readout": "random:kind",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.0,
+    "modifier": 0.0007,
+    "wordnet_ancestor": 0.1287,
+    "same_as_text": 0.114,
+    "other": 0.7567
+   },
+   {
+    "readout": "random:kind",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.0,
+    "modifier": 0.0,
+    "wordnet_ancestor": 0.0973,
+    "same_as_text": 0.1113,
+    "other": 0.7913
+   },
+   {
+    "readout": "random:kind",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1499,
+    "last_word": 0.0007,
+    "modifier": 0.0007,
+    "wordnet_ancestor": 0.0327,
+    "same_as_text": 0.01,
+    "other": 0.956
+   },
+   {
+    "readout": "random:kind",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1496,
+    "last_word": 0.0007,
+    "modifier": 0.0,
+    "wordnet_ancestor": 0.0348,
+    "same_as_text": 0.0134,
+    "other": 0.9512
+   },
+   {
+    "readout": "random:mean",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.0,
+    "modifier": 0.0013,
+    "wordnet_ancestor": 0.012,
+    "same_as_text": 0.0013,
+    "other": 0.9853
+   },
+   {
+    "readout": "random:mean",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.0007,
+    "modifier": 0.0,
+    "wordnet_ancestor": 0.01,
+    "same_as_text": 0.002,
+    "other": 0.9873
+   },
+   {
+    "readout": "random:mean",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1430,
+    "last_word": 0.0007,
+    "modifier": 0.0007,
+    "wordnet_ancestor": 0.0049,
+    "same_as_text": 0.0,
+    "other": 0.9937
+   },
+   {
+    "readout": "random:mean",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1422,
+    "last_word": 0.0007,
+    "modifier": 0.0,
+    "wordnet_ancestor": 0.0014,
+    "same_as_text": 0.0014,
+    "other": 0.9965
+   },
+   {
+    "readout": "random:name",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.0007,
+    "modifier": 0.0,
+    "wordnet_ancestor": 0.0047,
+    "same_as_text": 0.0033,
+    "other": 0.9913
+   },
+   {
+    "readout": "random:name",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.0,
+    "modifier": 0.0,
+    "wordnet_ancestor": 0.0053,
+    "same_as_text": 0.002,
+    "other": 0.9927
+   },
+   {
+    "readout": "random:name",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.0,
+    "modifier": 0.0,
+    "wordnet_ancestor": 0.0007,
+    "same_as_text": 0.0,
+    "other": 0.9993
+   },
+   {
+    "readout": "random:name",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.0,
+    "modifier": 0.0,
+    "wordnet_ancestor": 0.0013,
+    "same_as_text": 0.0,
+    "other": 0.9987
+   },
+   {
+    "readout": "residue:kind",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.0847,
+    "modifier": 0.02,
+    "wordnet_ancestor": 0.2527,
+    "same_as_text": 0.1673,
+    "other": 0.4753
+   },
+   {
+    "readout": "residue:kind",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.0407,
+    "modifier": 0.0133,
+    "wordnet_ancestor": 0.3187,
+    "same_as_text": 0.1833,
+    "other": 0.444
+   },
+   {
+    "readout": "residue:kind",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1477,
+    "last_word": 0.1266,
+    "modifier": 0.0217,
+    "wordnet_ancestor": 0.1875,
+    "same_as_text": 0.1009,
+    "other": 0.5633
+   },
+   {
+    "readout": "residue:kind",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1485,
+    "last_word": 0.0936,
+    "modifier": 0.0168,
+    "wordnet_ancestor": 0.2061,
+    "same_as_text": 0.1286,
+    "other": 0.5549
+   },
+   {
+    "readout": "residue:mean",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.2733,
+    "modifier": 0.056,
+    "wordnet_ancestor": 0.1127,
+    "same_as_text": 0.0753,
+    "other": 0.4827
+   },
+   {
+    "readout": "residue:mean",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.2113,
+    "modifier": 0.0607,
+    "wordnet_ancestor": 0.1353,
+    "same_as_text": 0.1187,
+    "other": 0.474
+   },
+   {
+    "readout": "residue:mean",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1484,
+    "last_word": 0.2143,
+    "modifier": 0.0465,
+    "wordnet_ancestor": 0.0842,
+    "same_as_text": 0.0943,
+    "other": 0.5606
+   },
+   {
+    "readout": "residue:mean",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1485,
+    "last_word": 0.1717,
+    "modifier": 0.0411,
+    "wordnet_ancestor": 0.0956,
+    "same_as_text": 0.1158,
+    "other": 0.5758
+   },
+   {
+    "readout": "residue:name",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.3333,
+    "modifier": 0.048,
+    "wordnet_ancestor": 0.0807,
+    "same_as_text": 0.0347,
+    "other": 0.5033
+   },
+   {
+    "readout": "residue:name",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.2707,
+    "modifier": 0.072,
+    "wordnet_ancestor": 0.09,
+    "same_as_text": 0.06,
+    "other": 0.5073
+   },
+   {
+    "readout": "residue:name",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1498,
+    "last_word": 0.2377,
+    "modifier": 0.0421,
+    "wordnet_ancestor": 0.0654,
+    "same_as_text": 0.0621,
+    "other": 0.5928
+   },
+   {
+    "readout": "residue:name",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.184,
+    "modifier": 0.0447,
+    "wordnet_ancestor": 0.0727,
+    "same_as_text": 0.0887,
+    "other": 0.61
+   },
+   {
+    "readout": "specific:kind",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.0767,
+    "modifier": 0.018,
+    "wordnet_ancestor": 0.2447,
+    "same_as_text": 0.1507,
+    "other": 0.51
+   },
+   {
+    "readout": "specific:kind",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.026,
+    "modifier": 0.012,
+    "wordnet_ancestor": 0.2933,
+    "same_as_text": 0.1747,
+    "other": 0.494
+   },
+   {
+    "readout": "specific:kind",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1483,
+    "last_word": 0.118,
+    "modifier": 0.0196,
+    "wordnet_ancestor": 0.1612,
+    "same_as_text": 0.0937,
+    "other": 0.6076
+   },
+   {
+    "readout": "specific:kind",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1493,
+    "last_word": 0.0831,
+    "modifier": 0.0127,
+    "wordnet_ancestor": 0.1875,
+    "same_as_text": 0.1145,
+    "other": 0.6021
+   },
+   {
+    "readout": "specific:mean",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.2867,
+    "modifier": 0.044,
+    "wordnet_ancestor": 0.11,
+    "same_as_text": 0.076,
+    "other": 0.4833
+   },
+   {
+    "readout": "specific:mean",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.2107,
+    "modifier": 0.0487,
+    "wordnet_ancestor": 0.1307,
+    "same_as_text": 0.1067,
+    "other": 0.5033
+   },
+   {
+    "readout": "specific:mean",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1480,
+    "last_word": 0.2311,
+    "modifier": 0.0358,
+    "wordnet_ancestor": 0.0858,
+    "same_as_text": 0.0865,
+    "other": 0.5608
+   },
+   {
+    "readout": "specific:mean",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1482,
+    "last_word": 0.1694,
+    "modifier": 0.0324,
+    "wordnet_ancestor": 0.0897,
+    "same_as_text": 0.1134,
+    "other": 0.5951
+   },
+   {
+    "readout": "specific:name",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.3247,
+    "modifier": 0.0413,
+    "wordnet_ancestor": 0.0813,
+    "same_as_text": 0.0373,
+    "other": 0.5153
+   },
+   {
+    "readout": "specific:name",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.2627,
+    "modifier": 0.0587,
+    "wordnet_ancestor": 0.082,
+    "same_as_text": 0.0573,
+    "other": 0.5393
+   },
+   {
+    "readout": "specific:name",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.2333,
+    "modifier": 0.028,
+    "wordnet_ancestor": 0.0647,
+    "same_as_text": 0.0553,
+    "other": 0.6187
+   },
+   {
+    "readout": "specific:name",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1499,
+    "last_word": 0.1875,
+    "modifier": 0.034,
+    "wordnet_ancestor": 0.0747,
+    "same_as_text": 0.0841,
+    "other": 0.6197
+   },
+   {
+    "readout": "state:kind",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.2173,
+    "modifier": 0.014,
+    "wordnet_ancestor": 0.292,
+    "same_as_text": 0.164,
+    "other": 0.3127
+   },
+   {
+    "readout": "state:kind",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.1273,
+    "modifier": 0.0127,
+    "wordnet_ancestor": 0.3227,
+    "same_as_text": 0.202,
+    "other": 0.3353
+   },
+   {
+    "readout": "state:kind",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1476,
+    "last_word": 0.3882,
+    "modifier": 0.021,
+    "wordnet_ancestor": 0.1714,
+    "same_as_text": 0.1186,
+    "other": 0.3008
+   },
+   {
+    "readout": "state:kind",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1492,
+    "last_word": 0.2916,
+    "modifier": 0.0188,
+    "wordnet_ancestor": 0.1944,
+    "same_as_text": 0.1528,
+    "other": 0.3425
+   },
+   {
+    "readout": "state:mean",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.5567,
+    "modifier": 0.0353,
+    "wordnet_ancestor": 0.1127,
+    "same_as_text": 0.13,
+    "other": 0.1653
+   },
+   {
+    "readout": "state:mean",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.4807,
+    "modifier": 0.0527,
+    "wordnet_ancestor": 0.122,
+    "same_as_text": 0.1573,
+    "other": 0.1873
+   },
+   {
+    "readout": "state:mean",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1499,
+    "last_word": 0.5364,
+    "modifier": 0.04,
+    "wordnet_ancestor": 0.0974,
+    "same_as_text": 0.1374,
+    "other": 0.1888
+   },
+   {
+    "readout": "state:mean",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1497,
+    "last_word": 0.4529,
+    "modifier": 0.0468,
+    "wordnet_ancestor": 0.0848,
+    "same_as_text": 0.1563,
+    "other": 0.2592
+   },
+   {
+    "readout": "state:name",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.722,
+    "modifier": 0.0433,
+    "wordnet_ancestor": 0.0533,
+    "same_as_text": 0.0373,
+    "other": 0.144
+   },
+   {
+    "readout": "state:name",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.6347,
+    "modifier": 0.0673,
+    "wordnet_ancestor": 0.0567,
+    "same_as_text": 0.068,
+    "other": 0.1733
+   },
+   {
+    "readout": "state:name",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.662,
+    "modifier": 0.0553,
+    "wordnet_ancestor": 0.0527,
+    "same_as_text": 0.0567,
+    "other": 0.1733
+   },
+   {
+    "readout": "state:name",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.5607,
+    "modifier": 0.064,
+    "wordnet_ancestor": 0.0527,
+    "same_as_text": 0.0973,
+    "other": 0.2253
+   },
+   {
+    "readout": "text:kind",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.1093,
+    "modifier": 0.0127,
+    "wordnet_ancestor": 0.3627,
+    "same_as_text": 0.0,
+    "other": 0.5153
+   },
+   {
+    "readout": "text:kind",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.0513,
+    "modifier": 0.024,
+    "wordnet_ancestor": 0.3667,
+    "same_as_text": 0.0,
+    "other": 0.558
+   },
+   {
+    "readout": "text:kind",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1493,
+    "last_word": 0.1708,
+    "modifier": 0.0355,
+    "wordnet_ancestor": 0.2699,
+    "same_as_text": 0.0,
+    "other": 0.5238
+   },
+   {
+    "readout": "text:kind",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1495,
+    "last_word": 0.1124,
+    "modifier": 0.0488,
+    "wordnet_ancestor": 0.2595,
+    "same_as_text": 0.0,
+    "other": 0.5793
+   },
+   {
+    "readout": "text:mean",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.3967,
+    "modifier": 0.202,
+    "wordnet_ancestor": 0.114,
+    "same_as_text": 0.0,
+    "other": 0.2873
+   },
+   {
+    "readout": "text:mean",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.2633,
+    "modifier": 0.28,
+    "wordnet_ancestor": 0.112,
+    "same_as_text": 0.0,
+    "other": 0.3447
+   },
+   {
+    "readout": "text:mean",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1491,
+    "last_word": 0.3736,
+    "modifier": 0.2401,
+    "wordnet_ancestor": 0.0838,
+    "same_as_text": 0.0,
+    "other": 0.3025
+   },
+   {
+    "readout": "text:mean",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1487,
+    "last_word": 0.2347,
+    "modifier": 0.2892,
+    "wordnet_ancestor": 0.0935,
+    "same_as_text": 0.0,
+    "other": 0.3826
+   },
+   {
+    "readout": "text:name",
+    "read": "raw",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.3853,
+    "modifier": 0.3353,
+    "wordnet_ancestor": 0.0793,
+    "same_as_text": 0.0,
+    "other": 0.2
+   },
+   {
+    "readout": "text:name",
+    "read": "raw",
+    "wordnet_says": "not compositional",
+    "n": 1500,
+    "last_word": 0.2793,
+    "modifier": 0.3647,
+    "wordnet_ancestor": 0.1007,
+    "same_as_text": 0.0,
+    "other": 0.2553
+   },
+   {
+    "readout": "text:name",
+    "read": "cal",
+    "wordnet_says": "compositional",
+    "n": 1500,
+    "last_word": 0.322,
+    "modifier": 0.372,
+    "wordnet_ancestor": 0.056,
+    "same_as_text": 0.0,
+    "other": 0.25
+   },
+   {
+    "readout": "text:name",
+    "read": "cal",
+    "wordnet_says": "not compositional",
+    "n": 1499,
+    "last_word": 0.1935,
+    "modifier": 0.3943,
+    "wordnet_ancestor": 0.064,
+    "same_as_text": 0.0,
+    "other": 0.3482
+   }
+  ],
+  "heads": [
+   {
+    "readout": "band:kind",
+    "who": "real",
+    "head_lift": 13.4434
+   },
+   {
+    "readout": "band:kind",
+    "who": "control",
+    "head_lift": 17.0
+   },
+   {
+    "readout": "band:mean",
+    "who": "real",
+    "head_lift": 23.9315
+   },
+   {
+    "readout": "band:mean",
+    "who": "control",
+    "head_lift": 25.5356
+   },
+   {
+    "readout": "band:name",
+    "who": "real",
+    "head_lift": 25.9312
+   },
+   {
+    "readout": "band:name",
+    "who": "control",
+    "head_lift": 26.9621
+   },
+   {
+    "readout": "random:kind",
+    "who": "real",
+    "head_lift": 2.2605
+   },
+   {
+    "readout": "random:kind",
+    "who": "control",
+    "head_lift": 2.5531
+   },
+   {
+    "readout": "random:mean",
+    "who": "real",
+    "head_lift": 7.9413
+   },
+   {
+    "readout": "random:mean",
+    "who": "control",
+    "head_lift": 8.4577
+   },
+   {
+    "readout": "random:name",
+    "who": "real",
+    "head_lift": 10.6749
+   },
+   {
+    "readout": "random:name",
+    "who": "control",
+    "head_lift": 10.9217
+   },
+   {
+    "readout": "residue:kind",
+    "who": "real",
+    "head_lift": 11.5601
+   },
+   {
+    "readout": "residue:kind",
+    "who": "control",
+    "head_lift": 13.0117
+   },
+   {
+    "readout": "residue:mean",
+    "who": "real",
+    "head_lift": 19.6313
+   },
+   {
+    "readout": "residue:mean",
+    "who": "control",
+    "head_lift": 21.8111
+   },
+   {
+    "readout": "residue:name",
+    "who": "real",
+    "head_lift": 22.2354
+   },
+   {
+    "readout": "residue:name",
+    "who": "control",
+    "head_lift": 23.7681
+   },
+   {
+    "readout": "specific:kind",
+    "who": "real",
+    "head_lift": 11.4583
+   },
+   {
+    "readout": "specific:kind",
+    "who": "control",
+    "head_lift": 12.8422
+   },
+   {
+    "readout": "specific:mean",
+    "who": "real",
+    "head_lift": 19.7427
+   },
+   {
+    "readout": "specific:mean",
+    "who": "control",
+    "head_lift": 21.6093
+   },
+   {
+    "readout": "specific:name",
+    "who": "real",
+    "head_lift": 22.1756
+   },
+   {
+    "readout": "specific:name",
+    "who": "control",
+    "head_lift": 23.6338
+   },
+   {
+    "readout": "state:kind",
+    "who": "real",
+    "head_lift": 17.027
+   },
+   {
+    "readout": "state:kind",
+    "who": "control",
+    "head_lift": 19.0649
+   },
+   {
+    "readout": "state:mean",
+    "who": "real",
+    "head_lift": 24.1719
+   },
+   {
+    "readout": "state:mean",
+    "who": "control",
+    "head_lift": 25.821
+   },
+   {
+    "readout": "state:name",
+    "who": "real",
+    "head_lift": 26.1356
+   },
+   {
+    "readout": "state:name",
+    "who": "control",
+    "head_lift": 27.0844
+   },
+   {
+    "readout": "text:kind",
+    "who": "real",
+    "head_lift": 12.4085
+   },
+   {
+    "readout": "text:kind",
+    "who": "control",
+    "head_lift": 13.7184
+   },
+   {
+    "readout": "text:mean",
+    "who": "real",
+    "head_lift": 22.5496
+   },
+   {
+    "readout": "text:mean",
+    "who": "control",
+    "head_lift": 21.0851
+   },
+   {
+    "readout": "text:name",
+    "who": "real",
+    "head_lift": 23.1653
+   },
+   {
+    "readout": "text:name",
+    "who": "control",
+    "head_lift": 22.4683
+   }
+  ],
+  "examples": [
+   {
+    "phrase": "hit man",
+    "control": "millennium man",
+    "wordnet": [
+     "murderer"
+    ],
+    "text": "criminal",
+    "band": "criminal",
+    "state": "assassin",
+    "specific": "assassin",
+    "control_specific": "hero",
+    "lift": 34.2209
+   },
+   {
+    "phrase": "neutral spirits",
+    "control": "cast spirits",
+    "wordnet": [
+     "alcohol"
+    ],
+    "text": "spirit",
+    "band": "spirit",
+    "state": "alcohol",
+    "specific": "alcohol",
+    "control_specific": "mourn",
+    "lift": 32.6972
+   },
+   {
+    "phrase": "brush cut",
+    "control": "daylight cut",
+    "wordnet": [
+     "haircut"
+    ],
+    "text": "cut",
+    "band": "cut",
+    "state": "cut",
+    "specific": "haircut",
+    "control_specific": "ref",
+    "lift": 32.5124
+   },
+   {
+    "phrase": "safety hat",
+    "control": "governed hat",
+    "wordnet": [
+     "helmet"
+    ],
+    "text": "protection",
+    "band": "protective",
+    "state": "protective",
+    "specific": "helmet",
+    "control_specific": "protective",
+    "lift": 31.4281
+   },
+   {
+    "phrase": "eye socket",
+    "control": "prophet socket",
+    "wordnet": [
+     "cavity"
+    ],
+    "text": "socket",
+    "band": "bone",
+    "state": "cavity",
+    "specific": "cavity",
+    "control_specific": "pcie",
+    "lift": 31.1412
+   },
+   {
+    "phrase": "home invasion",
+    "control": "pan invasion",
+    "wordnet": [
+     "burglary"
+    ],
+    "text": "invasion",
+    "band": "invasion",
+    "state": "invasion",
+    "specific": "invasion",
+    "control_specific": "invasion",
+    "lift": 30.3552
+   },
+   {
+    "phrase": "public relations",
+    "control": "die relations",
+    "wordnet": [
+     "promotion"
+    ],
+    "text": "public",
+    "band": "communication",
+    "state": "publicity",
+    "specific": "publicity",
+    "control_specific": "relationship",
+    "lift": 29.8101
+   },
+   {
+    "phrase": "tape machine",
+    "control": "club machine",
+    "wordnet": [
+     "recorder"
+    ],
+    "text": "device",
+    "band": "device",
+    "state": "recorder",
+    "specific": "recorder",
+    "control_specific": "machine",
+    "lift": 29.8052
+   },
+   {
+    "phrase": "unemployment rate",
+    "control": "anxiety rate",
+    "wordnet": [
+     "percentage"
+    ],
+    "text": "measure",
+    "band": "measure",
+    "state": "rate",
+    "specific": "percentage",
+    "control_specific": "rate",
+    "lift": 29.4782
+   },
+   {
+    "phrase": "triple jump",
+    "control": "sentence jump",
+    "wordnet": [
+     "athletics"
+    ],
+    "text": "jump",
+    "band": "jump",
+    "state": "jump",
+    "specific": "sprint",
+    "control_specific": "jump",
+    "lift": 29.4761
+   },
+   {
+    "phrase": "police state",
+    "control": "expansion state",
+    "wordnet": [
+     "dictatorship"
+    ],
+    "text": "totalitarian",
+    "band": "state",
+    "state": "totalitarian",
+    "specific": "totalitarian",
+    "control_specific": "state",
+    "lift": 29.4397
+   },
+   {
+    "phrase": "grade separation",
+    "control": "list separation",
+    "wordnet": [
+     "crossing"
+    ],
+    "text": "separ",
+    "band": "separ",
+    "state": "separation",
+    "specific": "crossing",
+    "control_specific": "separation",
+    "lift": 29.3499
+   },
+   {
+    "phrase": "belly flop",
+    "control": "readiness flop",
+    "wordnet": [
+     "dive"
+    ],
+    "text": "fall",
+    "band": "flop",
+    "state": "plunge",
+    "specific": "plunge",
+    "control_specific": "failure",
+    "lift": 29.2805
+   },
+   {
+    "phrase": "air cover",
+    "control": "infection cover",
+    "wordnet": [
+     "protection"
+    ],
+    "text": "protection",
+    "band": "protection",
+    "state": "cover",
+    "specific": "protection",
+    "control_specific": "cover",
+    "lift": 29.2469
+   },
+   {
+    "phrase": "field trip",
+    "control": "detail trip",
+    "wordnet": [
+     "excursion"
+    ],
+    "text": "experience",
+    "band": "trip",
+    "state": "excursion",
+    "specific": "excursion",
+    "control_specific": "trail",
+    "lift": 29.1976
+   },
+   {
+    "phrase": "house arrest",
+    "control": "waste arrest",
+    "wordnet": [
+     "confinement"
+    ],
+    "text": "restr",
+    "band": "constraint",
+    "state": "detention",
+    "specific": "supervision",
+    "control_specific": "arrest",
+    "lift": 29.0347
+   },
+   {
+    "phrase": "low spirits",
+    "control": "mean spirits",
+    "wordnet": [
+     "depression"
+    ],
+    "text": "des",
+    "band": "low",
+    "state": "depression",
+    "specific": "depressed",
+    "control_specific": "ghost",
+    "lift": 28.959
+   },
+   {
+    "phrase": "child support",
+    "control": "column support",
+    "wordnet": [
+     "payment"
+    ],
+    "text": "legal",
+    "band": "legal",
+    "state": "financial",
+    "specific": "financial",
+    "control_specific": "support",
+    "lift": 28.92
+   },
+   {
+    "phrase": "cottage pie",
+    "control": "concern pie",
+    "wordnet": [
+     "dish"
+    ],
+    "text": "pie",
+    "band": "pie",
+    "state": "pie",
+    "specific": "dish",
+    "control_specific": "pie",
+    "lift": 28.6878
+   },
+   {
+    "phrase": "executive director",
+    "control": "assessment director",
+    "wordnet": [
+     "administrator"
+    ],
+    "text": "leader",
+    "band": "leader",
+    "state": "administrator",
+    "specific": "administrator",
+    "control_specific": "sergeant",
+    "lift": 28.6692
+   },
+   {
+    "phrase": "bag lady",
+    "control": "shield lady",
+    "wordnet": [
+     "homeless"
+    ],
+    "text": "person",
+    "band": "person",
+    "state": "woman",
+    "specific": "homeless",
+    "control_specific": "guardian",
+    "lift": 28.6072
+   },
+   {
+    "phrase": "free throw",
+    "control": "wealth throw",
+    "wordnet": [
+     "shot"
+    ],
+    "text": "shot",
+    "band": "goal",
+    "state": "shot",
+    "specific": "shot",
+    "control_specific": "",
+    "lift": 28.5327
+   },
+   {
+    "phrase": "top round",
+    "control": "subject round",
+    "wordnet": [
+     "roast"
+    ],
+    "text": "round",
+    "band": "round",
+    "state": "round",
+    "specific": "beef",
+    "control_specific": "rotation",
+    "lift": 28.512
+   },
+   {
+    "phrase": "fruit juice",
+    "control": "alteration juice",
+    "wordnet": [
+     "beverage"
+    ],
+    "text": "juice",
+    "band": "juice",
+    "state": "juice",
+    "specific": "juice",
+    "control_specific": "injector",
+    "lift": 28.3536
+   },
+   {
+    "phrase": "yellow fever",
+    "control": "tsunami fever",
+    "wordnet": [
+     "disease"
+    ],
+    "text": "disease",
+    "band": "disease",
+    "state": "isease",
+    "specific": "disease",
+    "control_specific": "fever",
+    "lift": 28.3229
+   },
+   {
+    "phrase": "spring roll",
+    "control": "lemon roll",
+    "wordnet": [
+     "dish"
+    ],
+    "text": "dish",
+    "band": "food",
+    "state": "dish",
+    "specific": "dish",
+    "control_specific": "pastry",
+    "lift": 28.3043
+   },
+   {
+    "phrase": "crown gall",
+    "control": "ally gall",
+    "wordnet": [
+     "disease"
+    ],
+    "text": "disease",
+    "band": "disease",
+    "state": "disease",
+    "specific": "disease",
+    "control_specific": "infection",
+    "lift": 28.2787
+   },
+   {
+    "phrase": "shuttle bus",
+    "control": "playing bus",
+    "wordnet": [
+     "transport"
+    ],
+    "text": "transport",
+    "band": "transport",
+    "state": "transportation",
+    "specific": "transportation",
+    "control_specific": "track",
+    "lift": 28.2474
+   },
+   {
+    "phrase": "hero worship",
+    "control": "interview worship",
+    "wordnet": [
+     "admiration"
+    ],
+    "text": "rever",
+    "band": "worship",
+    "state": "admiration",
+    "specific": "admiration",
+    "control_specific": "pastor",
+    "lift": 28.2378
+   },
+   {
+    "phrase": "radio wave",
+    "control": "miracle wave",
+    "wordnet": [
+     "radiation"
+    ],
+    "text": "elect",
+    "band": "wave",
+    "state": "electromagnetic",
+    "specific": "wave",
+    "control_specific": "wave",
+    "lift": 28.1984
+   },
+   {
+    "phrase": "basketball player",
+    "control": "drop player",
+    "wordnet": [
+     "athlete"
+    ],
+    "text": "athlete",
+    "band": "person",
+    "state": "player",
+    "specific": "player",
+    "control_specific": "player",
+    "lift": 28.1917
+   },
+   {
+    "phrase": "brain damage",
+    "control": "infiltration damage",
+    "wordnet": [
+     "injury"
+    ],
+    "text": "injury",
+    "band": "injury",
+    "state": "injury",
+    "specific": "damage",
+    "control_specific": "injury",
+    "lift": 28.1857
+   },
+   {
+    "phrase": "lump sum",
+    "control": "capability sum",
+    "wordnet": [
+     "payment"
+    ],
+    "text": "lump",
+    "band": "sum",
+    "state": "sum",
+    "specific": "payment",
+    "control_specific": "consolid",
+    "lift": 28.1443
+   },
+   {
+    "phrase": "perfect pitch",
+    "control": "temperature pitch",
+    "wordnet": [
+     "hearing"
+    ],
+    "text": "ability",
+    "band": "ability",
+    "state": "musical",
+    "specific": "hearing",
+    "control_specific": "pitch",
+    "lift": 28.038
+   },
+   {
+    "phrase": "chili dog",
+    "control": "line dog",
+    "wordnet": [
+     "sandwich"
+    ],
+    "text": "chili",
+    "band": "dog",
+    "state": "sandwich",
+    "specific": "burger",
+    "control_specific": "dock",
+    "lift": 28.0279
+   },
+   {
+    "phrase": "onion salt",
+    "control": "shopping salt",
+    "wordnet": [
+     "seasoning"
+    ],
+    "text": "salt",
+    "band": "salt",
+    "state": "seasoning",
+    "specific": "protection",
+    "control_specific": "protection",
+    "lift": 28.0001
+   },
+   {
+    "phrase": "holding cell",
+    "control": "tale cell",
+    "wordnet": [
+     "jail"
+    ],
+    "text": "confinement",
+    "band": "con",
+    "state": "incarceration",
+    "specific": "incarceration",
+    "control_specific": "cell",
+    "lift": 27.9256
+   },
+   {
+    "phrase": "private eye",
+    "control": "sin eye",
+    "wordnet": [
+     "detective"
+    ],
+    "text": "detective",
+    "band": "detective",
+    "state": "detective",
+    "specific": "detective",
+    "control_specific": "eye",
+    "lift": 27.8944
+   },
+   {
+    "phrase": "sausage roll",
+    "control": "inquiry roll",
+    "wordnet": [
+     "pastry"
+    ],
+    "text": "sausage",
+    "band": "food",
+    "state": "pastry",
+    "specific": "pastry",
+    "control_specific": "roll",
+    "lift": 27.857
+   },
+   {
+    "phrase": "rabbit fever",
+    "control": "queen fever",
+    "wordnet": [
+     "disease"
+    ],
+    "text": "fever",
+    "band": "fever",
+    "state": "fever",
+    "specific": "fever",
+    "control_specific": "addiction",
+    "lift": 27.8379
+   }
+  ]
+ },
+ "residue_names": {
+  "on": 0.1058,
+  "null": 0.0017,
+  "by_size": [
+   {
+    "sizes": "2-2",
+    "nodes": 6252,
+    "on": 0.1585
+   },
+   {
+    "sizes": "3-5",
+    "nodes": 4831,
+    "on": 0.1047
+   },
+   {
+    "sizes": "6-20",
+    "nodes": 3087,
+    "on": 0.0398
+   },
+   {
+    "sizes": "21-100",
+    "nodes": 927,
+    "on": 0.0054
+   },
+   {
+    "sizes": "101+",
+    "nodes": 258,
+    "on": 0.0
+   }
+  ],
+  "distinct": 0.2204,
+  "top_words": [
+   "",
+   "protection",
+   "predator",
+   "tree",
+   "protective",
+   "vine",
+   "tool",
+   "storage",
+   "weed",
+   "transportation",
+   "pest",
+   "fern"
+  ]
+ }
+}
